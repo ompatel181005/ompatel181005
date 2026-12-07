@@ -153,6 +153,8 @@ section h2 { font-size: clamp(2.6rem, 6vw, 4.2rem); line-height: 1; margin: 0 0 
   transition: background 0.2s, color 0.2s;
 }
 .nav-links a:hover, .nav-links a.is-current { background: var(--text); color: var(--bg); }
+.nav-links a.nav-resume { border: 1px solid var(--text); color: var(--text); }
+.nav-links a.nav-resume:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .nav-toggle {
   display: none;
   background: none;
