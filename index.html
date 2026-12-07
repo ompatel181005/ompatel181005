@@ -10,7 +10,11 @@
 <meta property="og:title" content="Om Patel — Software Engineer" />
 <meta property="og:description" content="CS junior at UIC building AI tools, data systems and edge computer vision." />
 <meta property="og:url" content="https://omnp.me/" />
-<meta name="twitter:card" content="summary" />
+<meta property="og:image" content="https://omnp.me/assets/img/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://omnp.me/assets/img/og.png" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23ff5a36'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%23f4efe6' text-anchor='middle'%3EOp%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -219,7 +223,7 @@
           <li>Doubled a real-time pedestrian-flow pipeline from ~15 to 30 FPS on a Jetson Nano through software optimization, then benchmarked models across Jetson Nano, Orin and Thor (100+ FPS capability, production capped at 60 FPS).</li>
           <li>Deployed directional pedestrian counting with detection and multi-object tracking in UIC's main CS building. It ran 6-8 months with a live dashboard and reached zero observed counting error in manual validation.</li>
           <li>Built a multi-user image-streaming platform over 103M+ archived images that serves 40 concurrent streams on a 10-year-old CPU-only server, using per-session isolation and Redis caching.</li>
-          <li>Built a FastAPI and WebSocket telemetry service across 2 edge nodes on the NSF SAGE testbed: readings every 2 seconds, REST ingestion, query and CSV export, per-device auth, running as systemd services.</li>
+          <li>Built a FastAPI and WebSocket telemetry service (<a href="https://github.com/ompatel181005/Sensor_cluster_API">Jetson Sensor Hub</a>) across 2 edge nodes on the NSF SAGE testbed: readings every 2 seconds, REST ingestion, query and CSV export, per-device auth, running as systemd services.</li>
           <li>Fine-tuned a PyTorch computer-vision model on the lab's time-lapse images to classify weather on the edge.</li>
           <li>Building the ingestion pipeline for AskGeorge, a team-built agentic RAG system that helps scientists across institutions find people and resources (in progress).</li>
         </ul>
@@ -232,7 +236,7 @@
           <span class="xp-main">
             <span class="xp-role">Undergraduate Researcher</span>
             <span class="xp-org">UIC Innovation Center, with Apple's Community Education Initiative · Chicago, IL</span>
-            <span class="xp-sum">Tagalong, a campus-belonging app built on a team of 4 and demoed to Apple and UIC stakeholders.</span>
+            <span class="xp-sum">Tagalong, a campus-belonging iOS app built on a team of 4 and demoed to 20+ UIC and Apple stakeholders.</span>
           </span>
           <span class="xp-toggle" aria-hidden="true"></span>
         </summary>
@@ -241,7 +245,8 @@
           <li>Led development of the iOS app from design through build, across the iPhone app, home-screen widget and Apple Watch app.</li>
           <li>Designed the full flow and every screen in Figma, then iterated on high-fidelity screens in Claude Design.</li>
           <li>Built features including friend nudges and a MapKit heatmap of where events and people concentrate.</li>
-          <li>Ran the research behind it: 214-person surveys, 107-person workshops, and a 12-concept feedback study that set a tiered roadmap.</li>
+          <li>Ran the research behind it: a 214-person survey and 107-person workshops found 88% of students go when a friend invites them, so we rebuilt the app around invites.</li>
+          <li>Tested 12 feature ideas with 19 students and used their scores to set a tiered roadmap.</li>
           <li>Validated the build in 3 pre-college workshops; the final one scored 4.36/5 overall satisfaction (n=11).</li>
         </ul>
         <p class="xp-stack"><span>Stack</span> Swift, Xcode, MapKit, WidgetKit, watchOS, Figma</p>
@@ -264,6 +269,7 @@
       <button class="filter-btn" data-filter="quant" role="tab" aria-selected="false">Quant &amp; Finance</button>
       <button class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Systems</button>
       <button class="filter-btn" data-filter="apps" role="tab" aria-selected="false">Apps</button>
+      <button class="filter-btn" data-filter="hardware" role="tab" aria-selected="false">Hardware</button>
     </div>
 
     <div class="project-grid">
@@ -310,6 +316,28 @@
           <li>Built with a team of 4.</li>
         </ul>
         <p class="status"><span class="status-dot" aria-hidden="true"></span>Hackathon winner, team of 4</p>
+      </article>
+
+      <article class="project-card" data-category="apps systems">
+        <p class="award">🚀 NASA Space Apps Challenge 2026</p>
+        <div class="project-head">
+          <h3>Into The Unknown</h3>
+          <div class="project-links">
+            <a href="https://space.omnp.me/" aria-label="Into The Unknown live app" title="Open the live app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+            <a href="https://github.com/ompatel181005/IntoTheUnknown" aria-label="Into The Unknown on GitHub" title="View on GitHub"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+          </div>
+        </div>
+        <p class="project-desc">Pick any spot in the sky and watch NASA SPHEREx telescope observations play back as a flipbook, to spot stars and objects that moved or changed.</p>
+        <p class="project-tagline">Python · FastAPI · React · Azure · Astropy · GitHub Actions</p>
+        <ul>
+          <li>My role: cloud and data engineer on team LOGICA, and the repo's top committer.</li>
+          <li>Deployed the app on Azure Container Apps with GitHub Actions CI/CD over OIDC and a managed identity, so no secrets are stored anywhere.</li>
+          <li>Built a scheduled Azure Functions watcher that checks NASA's archive for new data, and set up the custom HTTPS domain.</li>
+          <li>Built the Gaia DR3 star query that predicts where each star should be in every observation.</li>
+          <li>Ran the five-target science check: Barnard's Star motion matched an independent Gaia prediction to a 0.041 px error (pass gate: 0.2 px).</li>
+          <li>Added multilingual learning activities in English, Spanish and Hindi, plus latency, cache-hit and archive-failure metrics.</li>
+        </ul>
+        <p class="status"><span class="status-dot" aria-hidden="true"></span>NASA Space Apps 2026, team LOGICA</p>
       </article>
 
       <article class="project-card" data-category="quant ai-ml winner">
@@ -391,6 +419,42 @@
         <p class="status"><span class="status-dot" aria-hidden="true"></span>Ongoing</p>
       </article>
 
+      <article class="project-card" data-category="quant">
+        <p class="award">Akuna Capital Virtual Quant Trading Challenge</p>
+        <div class="project-head">
+          <h3>Binary-Options Market Maker</h3>
+          <div class="project-links">
+            <span class="private-badge">No public repo</span>
+          </div>
+        </div>
+        <p class="project-desc">Market-making bot for Akuna Capital's invite-only virtual quant trading challenge.</p>
+        <p class="project-tagline">Python</p>
+        <ul>
+          <li>Quoted binary options on 3 underlyings and scored 16.4/20 after 13 iterations, with zero bankruptcies and 8 session wins.</li>
+          <li>Matched the theoretical-price test to 0.0000 error.</li>
+          <li>Built a local mock exchange to test one change at a time, which showed pricing accuracy mattered more than spread width.</li>
+        </ul>
+        <p class="status"><span class="status-dot" aria-hidden="true"></span>Invite-only, 2026</p>
+      </article>
+
+      <article class="project-card" data-category="quant">
+        <p class="award">📈 Top 8% of 18,000+ teams</p>
+        <div class="project-head">
+          <h3>IMC Prosperity 4</h3>
+          <div class="project-links">
+            <span class="private-badge">No public repo</span>
+          </div>
+        </div>
+        <p class="project-desc">Global algorithmic trading competition, competed solo across all 5 rounds.</p>
+        <p class="project-tagline">Python</p>
+        <ul>
+          <li>Built market-making, mean-reversion, stat-arb and options-pricing algorithms.</li>
+          <li>Priced options with Monte Carlo simulation in the manual rounds.</li>
+          <li>Fixed an EMA fair-value lag and a position-guard bug along the way.</li>
+        </ul>
+        <p class="status"><span class="status-dot" aria-hidden="true"></span>Top 8% solo of 18,000+ teams, top 1% in one round</p>
+      </article>
+
       <article class="project-card" data-category="ai-ml systems">
         <div class="project-head">
           <h3>LLM Training on a Supercomputer</h3>
@@ -406,6 +470,40 @@
           <li>Presented a FastAPI demo to the cohort.</li>
         </ul>
         <p class="status"><span class="status-dot" aria-hidden="true"></span>Argonne ALCF Intro to HPC Bootcamp, Aug 2026</p>
+      </article>
+
+      <article class="project-card" data-category="systems hardware">
+        <div class="project-head">
+          <h3>Jetson Sensor Hub</h3>
+          <div class="project-links">
+            <a href="https://github.com/ompatel181005/Sensor_cluster_API" aria-label="Jetson Sensor Hub on GitHub" title="View on GitHub"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+          </div>
+        </div>
+        <p class="project-desc">Telemetry platform that streams sensor readings from NVIDIA Jetson edge devices into one API and dashboard.</p>
+        <p class="project-tagline">Python · FastAPI · WebSockets · SQLite · Streamlit · systemd</p>
+        <ul>
+          <li>Collects readings every 2 seconds across 2 edge nodes on the NSF SAGE testbed, with no required cloud dependency.</li>
+          <li>REST ingestion, querying and per-day CSV export, with per-device authentication.</li>
+          <li>Optional WebSocket streaming for real-time use; runs as systemd services.</li>
+          <li>Presented as a poster at GCASR 2026.</li>
+        </ul>
+        <p class="status"><span class="status-dot" aria-hidden="true"></span>EVL research, GCASR 2026 poster</p>
+      </article>
+
+      <article class="project-card" data-category="hardware apps">
+        <div class="project-head">
+          <h3>RhythmSync</h3>
+          <div class="project-links">
+            <span class="private-badge">Code private</span>
+          </div>
+        </div>
+        <p class="project-desc">Piano Tiles-style rhythm game spread across 4 Arduinos that talk to each other over I2C.</p>
+        <p class="project-tagline">Arduino · I2C</p>
+        <ul>
+          <li>My part: the controller board, on an Arduino R4 WiFi, with a joystick, lane buttons and a potentiometer.</li>
+          <li>Built to a spec of 4+ Arduinos and 8+ types of external devices, all coordinating over I2C.</li>
+        </ul>
+        <p class="status"><span class="status-dot" aria-hidden="true"></span>CS 362, team of 4</p>
       </article>
 
       <article class="project-card" data-category="systems">
@@ -432,8 +530,15 @@
           </div>
         </div>
         <p class="project-desc">Responsible-AI recommender over public Census, migration and rent data.</p>
-        <p class="project-tagline">Python · pandas · scikit-learn · MCP</p>
-                <p class="status"><span class="status-dot" aria-hidden="true"></span>In progress, Break Through Tech AI Studio</p>
+        <p class="project-tagline">Python · pandas · scikit-learn · MCP · VADER</p>
+        <ul>
+          <li>Building the ranking engine with a budget filter, plus an evaluation runner on held-out user profiles.</li>
+          <li>Built the MCP server the agent uses, including a tool that surfaces themes from neighborhood reviews.</li>
+          <li>Wired a teammate's sentiment model into that tool, so every review snippet carries a sentiment label.</li>
+          <li>Safety mentions get flagged for review instead of scored, and the agent is never allowed to call an area safe or unsafe.</li>
+          <li>Fixed grounding: the index now drops any tag whose quote isn't actually in the review.</li>
+        </ul>
+        <p class="status"><span class="status-dot" aria-hidden="true"></span>In progress, Break Through Tech AI Studio</p>
       </article>
 
       <article class="project-card" data-category="ai-ml">
@@ -443,9 +548,14 @@
             
           </div>
         </div>
-        <p class="project-desc">Compares logistic regression, fine-tuned BERT and LLMs on six-class truthfulness labels.</p>
-        <p class="project-tagline">Python</p>
-                <p class="status"><span class="status-dot" aria-hidden="true"></span>In progress, CS 412, team of 3</p>
+        <p class="project-desc">Compares logistic regression, fine-tuned RoBERTa and LLMs on six-class truthfulness labels for 12,836 political claims.</p>
+        <p class="project-tagline">Python · PyTorch · RoBERTa · scikit-learn</p>
+        <ul>
+          <li>Found that the dataset's released speaker history leaks the labels: it lifts logistic regression macro-F1 from 0.25 to 0.44, but clean history only reaches 0.252.</li>
+          <li>Tested on 289 speakers never seen in training, where the large text-only model gained +0.022.</li>
+          <li>Compared RoBERTa-base and RoBERTa-large over 3 seeds against prompting Qwen3 1.7B and Granite 4.0 Micro.</li>
+        </ul>
+        <p class="status"><span class="status-dot" aria-hidden="true"></span>CS 412, team of 3</p>
       </article>
 
     </div>
